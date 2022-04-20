@@ -1,1 +1,1 @@
-Welcome to the lal wiki!!!
+lal中文文档： https://pengrl.com/lal
