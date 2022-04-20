@@ -1,1 +1,1 @@
-Welcome to the lal wiki!
+Welcome to the lal wiki!!!
